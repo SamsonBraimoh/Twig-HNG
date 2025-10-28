@@ -1,0 +1,9 @@
+{
+  "name": "extraordinator/twig-demo",
+  "autoload": {
+    "psr-4": {
+      "Extraordinator\\TwigDemo\\": "src/"
+    }
+  },
+  "require": {}
+}
